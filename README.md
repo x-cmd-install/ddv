@@ -47,12 +47,12 @@ Total: **6,351** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 3 | 0 | 1 | 0 | 19 |
-| last60d | 2026-10-01 | 0 | 3 | 0 | 1 | 0 | 19 |
-| 90d | 2026-09-01 | 0 | 3 | 0 | 1 | 0 | 19 |
-| last180d | 2026-06-03 | 0 | 3 | 0 | 1 | 0 | 19 |
-| 360d | 2025-12-05 | 2 | 12 | 0 | 3 | 0 | 66 |
-| last720d | 2024-12-10 | 4 | 24 | 1 | 5 | 2 | 143 |
+| 30d | 2026-11-01 | 0 | 3 | 0 | 1 | 0 | 19 |
+| last60d | 2026-10-02 | 0 | 3 | 0 | 1 | 0 | 19 |
+| 90d | 2026-09-02 | 0 | 3 | 0 | 1 | 0 | 19 |
+| last180d | 2026-06-04 | 0 | 3 | 0 | 1 | 0 | 19 |
+| 360d | 2025-12-06 | 2 | 12 | 0 | 3 | 0 | 66 |
+| last720d | 2024-12-11 | 4 | 24 | 1 | 5 | 2 | 143 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for ddv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T05:11:12Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T13:06:51Z._
